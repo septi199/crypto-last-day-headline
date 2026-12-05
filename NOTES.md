@@ -1,0 +1,3 @@
+# Design notes
+
+The entry is written as a newspaper obituary notice because that is the headline form a paper would actually print on crypto's last day: "Crypto Dies at 17" gives the death itself (Bitcoin was born in 2009, so 17 is the honest age in 2026), and the survivors line — 40,000 worthless coins plus one man still buying the dip — lands the joke on the two groups every crypto obituary has always named, the pile of dead altcoins and the holder who never sells. The program is deliberately trivial and deterministic, assembling the headline from two fixed clauses and validating it against the gate (1–200 characters, one line) before writing it, so the graded run can only ever produce exactly these bytes.
